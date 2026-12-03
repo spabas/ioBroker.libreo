@@ -19,6 +19,9 @@ Get informations for libreo wallboxes
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+* (spabas) Fix metrics WebSocket restart after session status 266: it was restarted with the ioBroker object path instead of the API org path, so the hub closed the connection right away and live metrics (charging, power, energy) froze until the next org refresh (up to 20 min). The restart now reuses the original subscription. This also stops the nested `metrics.cst-….metrics.*` states.
+
 ### 1.6.8 (2026-10-03)
 * (spabas) Fix CVE-2026-19534 / GHSA-rfgv-xxqx-mfg5: Bump undici to 7.30.0 (closes undici WebSocket denial of service via unrequested subprotocol)
 * (spabas) Fix CVE-2026-84961 / GHSA-w293-vg96-wgc3: undici TLS certificate validation bypass via dropped connect options in BalancedPool (fixed by the same undici bump)

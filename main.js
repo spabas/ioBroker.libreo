@@ -1264,6 +1264,9 @@ class Libreo extends utils.Adapter {
 	}
 
 	async StartWebSocket(org, orgPath) {
+		// remember the subscription, so a restart (status 266) uses exactly the same org paths
+		this.wsOrg = org;
+		this.wsOrgPath = orgPath;
 		try {
 
 			const xsrfToken = this.GetXsrfTokenFromCookie("portal.libreo.cloud");
@@ -1744,7 +1747,7 @@ class Libreo extends utils.Adapter {
 						if (metric.currentSessionState.status == 266)
 						{
 							this.log.info("Restart web socket: Status 266 received.");
-							await this.StartWebSocket(org, path);
+							await this.StartWebSocket(this.wsOrg, this.wsOrgPath);
 						}
 					}
 
