@@ -19,7 +19,7 @@ Get informations for libreo wallboxes
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 1.6.10 (2026-12-27)
 * (spabas) Security: remove cheerio and its HTML parser dependencies (parse5, domutils, css-what, css-select, htmlparser2, undici 7). The login form is now read by a small built-in parser. Closes CVE-2026-133245, CVE-2026-145164, CVE-2026-145168, CVE-2026-141399/-141400/-141401 and the undici advisories CVE-2026-87018, -87029, -109383, -109829, -109841, -109869, -109932
 * (spabas) Security: bump axios to 1.23 (CVE-2026-139876, CVE-2026-144616; follow-redirects CVE-2026-111755/-111756) and ws to 8.23 (CVE-2026-140009)
 * (spabas) Dev: bump @iobroker/testing to 6 and mocha to 12, override cross-spawn (CVE-2026-137197/-137198); CI now tests on Node 22 and 24 (js-controller 8 requires Node >= 22)
