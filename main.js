@@ -7,10 +7,10 @@
 // The adapter-core module gives you access to the core ioBroker functions
 // you need to create an adapter
 const utils = require("@iobroker/adapter-core");
+const { parseHiddenForm } = require("./lib/parseHiddenForm");
 
 // Load your modules here, e.g.:
 const axios = require("axios").default;
-const cheerio = require("cheerio");
 const { wrapper } = require("axios-cookiejar-support");
 const tough = require("tough-cookie");
 const CircularJSON = require("circular-json");
@@ -325,14 +325,8 @@ class Libreo extends utils.Adapter {
 				//console.log('Auth2-Response: ' + CircularJSON.stringify(authResponse2));
 
 				// Wir parsen das empfangene HTML um die Formularfelder mit enthaltenem Auth-Code zu extrahieren
-				const $ = cheerio.load(authResponse2.data);
-				const formAction = $("form").attr("action");
-				const hiddenFields = $("form input[type=\"hidden\"]");
-
-				const formData = {};
-				hiddenFields.each((i, field) => {
-					formData[$(field).attr("name")] = $(field).attr("value");
-				});
+				// (ohne cheerio: nur <form action> und versteckte <input>-Felder werden gebraucht)
+				const { action: formAction, fields: formData } = parseHiddenForm(authResponse2.data);
 
 				// Ausgabe der extrahierten Daten
 				this.log.debug("Form Action URL: " + formAction);
