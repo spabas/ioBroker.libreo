@@ -19,7 +19,7 @@ Get informations for libreo wallboxes
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 1.6.9 (2026-12-27)
 * (spabas) Fix metrics WebSocket restart after session status 266: it was restarted with the ioBroker object path instead of the API org path, so the hub closed the connection right away and live metrics (charging, power, energy) froze until the next org refresh (up to 20 min). The restart now reuses the original subscription. This also stops the nested `metrics.cst-….metrics.*` states.
 
 ### 1.6.8 (2026-10-03)

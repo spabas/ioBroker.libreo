@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "libreo",
-    "version": "1.6.8",
+    "version": "1.6.9",
     "news": {
+      "1.6.9": {
+        "en": "Fix metrics WebSocket restart after session status 266: it was restarted with the ioBroker object path instead of the API org path, so the hub closed the connection right away and live metrics (charging, power, energy) froze until the next org refresh (up to 20 min). The restart now reuses the original subscription. This also stops the nested `metrics.cst-….metrics.*` states.",
+        "de": "Fix Metrics WebSocket nach Sitzungsstatus 266: Er wurde mit dem ioBroker-Objektpfad statt mit dem API-Org-Pfad neu gestartet, sodass der Hub die Verbindung sofort schloss und Live-Metriken (Laden, Strom, Energie) bis zum nächsten Org-Update einfrieren (bis zu 20 min). Der Restart verwendet nun das Originalabo. Das stoppt auch die „metrics.cst-... metrics.*“ -Zustände.",
+        "ru": "Исправление метрик: WebSocket перезапускался после статуса сеанса 266: он был перезапущен с использованием пути к объекту IOBroker вместо пути к организации API, поэтому хаб сразу же закрыл соединение, а текущие показатели (зарядка, мощность, энергия) зависли до следующего обновления организации (до 20 минут). Теперь при перезапуске исходная подписка повторно используется. Это также останавливает вложенные состояния `metrics.cst-... metrics.*`.",
+        "pt": "O WebSocket reiniciou as métricas após o status 266 da sessão: foi reiniciado com o caminho do objeto IOBroker em vez do caminho da API, então o hub fechou a conexão imediatamente e as métricas ao vivo (carga, energia) travaram até a próxima atualização (até 20 min). O reinício agora reusa a assinatura original. Isso também pára os estados aninhados de `metrics.cst-... *`.",
+        "nl": "Statistieken herstellen WebSocket herstart na sessiestatus 266: het werd opnieuw gestart met het IOBroker-objectpad in plaats van het API-organisatiepad, dus de hub verbrak de verbinding meteen en de live statistieken (opladen, vermogen, energie) liepen vast tot de volgende organisatievernieuwing (tot 20 minuten). Bij de herstart wordt nu het oorspronkelijke abonnement opnieuw gebruikt. Dit stopt ook de geneste `metrics.cst-... metrics.*` statussen.",
+        "fr": "Fix Metrics WebSocket redémarre après le statut 266 : il a été redémarré avec le chemin de l'objet IObroker au lieu de celui de l'API. Le hub a donc immédiatement fermé la connexion et les statistiques en temps réel (charge, alimentation, énergie) ont été bloquées jusqu'à la prochaine actualisation de l'organisation (20 minutes maximum). Le redémarrage réutilise l'abonnement initial. Cela arrête également les états imbriqués « metrics.cst-... metrics.* ».",
+        "it": "Riavvio di WebSocket dopo lo stato della sessione 266: è stato riavviato con il percorso oggetto IOBroker anziché con il percorso API org, quindi l'hub ha chiuso subito la connessione e i parametri attivi (carica, potenza, energia) Il riavvio ora riusa l'abbonamento originale. Ferma anche gli stati annidati `metrics.cst-... metrics.*`.",
+        "es": "Corregir el reinicio de WebSocket tras el estado 266 de la sesión: se reinició con la ruta del objeto de IOBroker en lugar de la ruta de la organización de la API, por lo que el hub cerró la conexión de inmediato y las métricas en vivo (carga, potencia, energía) se congelaron hasta la próxima actualización de la organización (hasta 20 minutos). El reinicio ahora reutiliza la suscripción original. Esto también detiene los estados anidados de `metrics.cst-... metrics.*`.",
+        "pl": "Napraw metryki Uruchom ponownie WebSocket po statusie sesji 266: został ponownie uruchomiony ścieżką obiektu ioBroker zamiast ścieżki organizacji API, więc hub natychmiast zamknął połączenie, a metryki na żywo (ładowanie, zasilanie, energia) zamarzają do następnego odświeżenia organizacji (do 20 minut). Ponowne uruchomienie ponownie wykorzystuje oryginalną subskrypcję. Zatrzymuje to również zagnieżdżone stany `metrics.cst-... metrics.*`.",
+        "uk": "Виправлено перезапуск показників WebSocket після статусу сеансу 266: він був перезапущений за допомогою шляху об'єкта IObroker замість шляху організації API, тому хаб негайно закрив з'єднання, а реальні показники (зарядка, живлення, енергія) замерзли до наступного оновлення організації (до 20 хв). Перезапуск тепер повторно використовує початкову підписку. Це також зупиняє вкладені стани `metrics.cst-... metrics.*`.",
+        "zh-cn": "修复指标 WebSocket 在会话状态后重新启动 266：它使用 IOBroker 对象路径而不是 API 组织路径重新启动，因此中心立即关闭了连接，实时指标（充电、电量、能耗）会冻结直到下次组织刷新（最多 20 分钟）。现在，重启会重复使用原始订阅。这也会停止嵌套的 `metrics.cst-... metrics.*` 状态。"
+      },
       "1.6.8": {
         "en": "Fix CVE-2026-19534 / GHSA-rfgv-xxqx-mfg5: Bump undici to 7.30.0 (closes undici WebSocket denial of service via unrequested subprotocol)\nFix CVE-2026-84961 / GHSA-w293-vg96-wgc3: undici TLS certificate validation bypass via dropped connect options in BalancedPool (fixed by the same undici bump)\nDrop unused transitive undici 6.x (optional peer of http-cookie-agent), closing its advisories as well\nResolve remaining dev-dependency advisories (brace-expansion, js-yaml, adm-zip) via npm audit fix - npm audit now reports 0 vulnerabilities",
         "de": "Fix CVE-2026-19534/GHSA-RFGV-xxqx-MFG5: Bump undici auf 7.30.0 (schließt Undici WebSocket per unangefordertem Subprotokoll)\nFix CVE-2026-84961/Ghsa-W293-VG96-WGC3: Umgehung des UNDICI-TLS-Zertifikats über Drop-Connect-Optionen in BalancedPool (behoben durch denselben UNI-Bump)\nLöschen Sie unbenutzte Transitive Undici 6.x (optionaler Peer von Http-Cookie-Agent) und schließen Sie auch\nLöse verbleibende Dev-Dependency-Hinweise (Brace-Expansion, JS-YAML, ADM-Zip) per npm audit fix — npm audit meldet jetzt 0 Schwachstellen",
@@ -80,19 +93,6 @@
         "pl": "Poprawiono CVE- 2026- 40175: Aktualizuj aksjozy do 1.15.0",
         "uk": "Виправлення CVE-2026-40175: Update axios до 1.15.0",
         "zh-cn": "Fix CVE-2026-40175:将轴线更新至1.15.0"
-      },
-      "1.6.2": {
-        "en": "Lib update / audit fix",
-        "de": "Lib update / audit fix",
-        "ru": "Обновление Lib / исправление аудита",
-        "pt": "Atualização da Lib / correção de auditoria",
-        "nl": "Lib update / audit fix",
-        "fr": "Lib mise à jour / correction d'audit",
-        "it": "Aggiornamento Lib / correzione di audit",
-        "es": "Actualización de Lib / corrección de auditoría",
-        "pl": "Lib update / audyt fix",
-        "uk": "Оновлення Lib / аудит виправити",
-        "zh-cn": "Lib 更新/审计修正"
       }
     },
     "title": "Libreo Wallbox",
