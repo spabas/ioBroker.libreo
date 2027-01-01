@@ -19,7 +19,7 @@ Get informations for libreo wallboxes
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 1.6.12 (2027-01-01)
 * (spabas) Dependencies: @iobroker/adapter-core 3.3.2 -> 3.5.0
 
 ### 1.6.11 (2027-01-01)

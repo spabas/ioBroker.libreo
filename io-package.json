@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "libreo",
-    "version": "1.6.11",
+    "version": "1.6.12",
     "news": {
+      "1.6.12": {
+        "en": "Dependencies: @iobroker/adapter-core 3.3.2 -> 3.5.0",
+        "de": "Abhängigkeiten: @iobroker /adapter-core 3.3.2 -> 3.5.0",
+        "ru": "Зависимости: @iobroker /adapter-core 3.3.2 -> 3.5.0",
+        "pt": "Dependências: @iobroker /adapter-core 3.3.2 -> 3.5.0",
+        "nl": "Afhankelijkheden: @iobroker /adapter-core 3.3.2 -> 3.5.0",
+        "fr": "Dépendances : @iobroker /adapter-core 3.3.2 -> 3.5.0",
+        "it": "Dipendenze: @iobroker /adapter-core 3.3.2 -> 3.5.0",
+        "es": "Dependencias: @iobroker /adapter-core 3.3.2 -> 3.5.0",
+        "pl": "Zależności: @iobroker /adapter-core 3.3.2 -> 3.5.0",
+        "uk": "Залежності: @iobroker /адаптер-ядро 3.3.2 -> 3.5.0",
+        "zh-cn": "依赖关系：@iobroker /adapter-core 3.3.2-> 3.5.0"
+      },
       "1.6.11": {
         "en": "Dev tooling: TypeScript 7, release-script 5, sinon 22, js-yaml 4.3.3; type annotations for the stricter TypeScript 7 check (no functional change)\nCI: grouped monthly Dependabot updates, removed unused auto-merge workflow\nSecurity (dev dependencies only): glob, minimatch and uuid advisories resolved via overrides; npm audit reports 0 vulnerabilities",
         "de": "Entwicklertools: TypeScript 7, Release-Script 5, Sinon 22, js-yaml 4.3.3; Typanmerkungen für den strengeren TypeScript 7-Test (keine Funktionsänderung)\nCI: Monatliche Dependabot-Updates, unbenutzter Auto-Merge entfernt\nSicherheit (nur Dev-Abhängigkeiten): Glob-, Minimatch- und UUID-Meldungen per Overrides; npm audit meldet 0 Schwachstellen",
@@ -80,19 +93,6 @@
         "pl": "Poprawiono GHSA-gv7w-rqvm-qjhr: Zastąp esbuild wersją 0.28.1 (zamyka ostrzeżenie RCE dotyczące integralności binarnej esbuild Deno)\nZaktualizuj ws do 8.21.0 (zamyka GHSA-58qx-3vcg-4xpx i GHSA-96hv-2xvq-fx4p)\nRozwiąż przechodnie ostrzeżenia @grpc/grpc-js i uuid za pomocą npm audit fix",
         "uk": "Виправлення GHSA-gv7w-rqvm-qjhr: Перевизначення esbuild на 0.28.1 (закриває застереження RCE щодо цілісності двійкового файлу esbuild Deno)\nОновлення ws до 8.21.0 (закриває GHSA-58qx-3vcg-4xpx та GHSA-96hv-2xvq-fx4p)\nУсунення транзитивних застережень @grpc/grpc-js та uuid через npm audit fix",
         "zh-cn": "修复 GHSA-gv7w-rqvm-qjhr：将 esbuild 覆盖为 0.28.1（关闭 esbuild Deno 二进制完整性 RCE 公告）\n将 ws 更新为 8.21.0（关闭 GHSA-58qx-3vcg-4xpx 和 GHSA-96hv-2xvq-fx4p）\n通过 npm audit fix 解决传递依赖 @grpc/grpc-js 和 uuid 的公告"
-      },
-      "1.6.5": {
-        "en": "Fix GHSA-66ff-xgx4-vchm: Update protobufjs to 7.5.8 (also closes 6 further protobufjs advisories)\nUpdate axios to 1.16.1 (closes 13 axios advisories)\nOverride esbuild to 0.25.x (closes GHSA-67mh-4wv8-2f99)",
-        "de": "Fix GHSA-66ff-xgx4-vchm: Update protobufjs to 7.5.8 (verschließt auch 6 weitere protobufjs Advisories)\nAxios auf 1.16.1 aktualisieren (schließt 13 Axios-Berater)\nOverride esbuild to 0.25.x (schließt GHSA-67mh-4wv8-2f99)",
-        "ru": "Исправление GHSA-66ff-xgx4-vchm: обновление протобуфей до 7,5.8 (также закрывает 6 дополнительных рекомендаций по протобуфеям)\nОбновление axios до 1.16.1 (закрывает 13 рекомендаций axios)\nОверрайд построен до 0.25.x (закрывает GHSA-67mh-4wv8-2f99)",
-        "pt": "Corrigir GHSA-66ff-xgx4-vchm: Atualizar protobufjs para 7.5.8 (também fecha mais 6 avisos protobufjs)\nAtualizar axios para 1.16.1 (fecha 13 axios)\nSubstituir esbuild para 0.25.x (fecha GHSA-67mh-4wv8-2f99)",
-        "nl": "Fix GHSA-66ff-xgx4-vchm: Update protobufjs naar 7.5.8 (sluit ook 6 verdere protobufjs adviseurs)\nBijwerken van axio's naar 1.16.1 (sluit 13 axios-adviseurs)\nOverride esbuild to 0.25.x (sluit GHSA-67mh-4wv8-2f99)",
-        "fr": "Correction du SGHA-66ff-xgx4-vchm: Mettre à jour le protobufjs à 7.5.8 (ferme également 6 autres avis protobufjs)\nMettre à jour axios à 1.16.1 (ferme 13 avis axios)\nSurpasser l'esbuilding à 0,25.x (ferme le SGHA-67mh-4wv8-2f99)",
-        "it": "Fissare GHSA-66ff-xgx4-vchm: Aggiornare protobufjs a 7.5.8 (chiude anche 6 ulteriori consulenti protobufjs)\nAxios aggiornamento a 1.16.1 (chiude 13 consulenti assi)\nOverride esbuild a 0.25.x (chiude GHSA-67mh-4wv8-2f99)",
-        "es": "Fijar GHSA-66ff-xgx4-vchm: Actualizar protobufjs a 7.5.8 (también cierra 6 nuevas asesorías protobufjs)\nActualizar axios a 1.16.1 (cerca 13 axios asesores)\nOverride esbuild to 0.25.x (closes GHSA-67mh-4wv8-2f99)",
-        "pl": "Poprawiono GHSA- 66ff- xgx4-vchm: Aktualizuj protobufjs do 7.5.8 (także zamyka 6 dalszych doradców protobufjs)\nAktualizuj aksjos do 1.16.1 (zamyka 13 aksjońskich doradców)\nOverride esbuild to 0.25.x (closes GHSA- 67mh- 4wv8- 2f99)",
-        "uk": "Виправлення GHSA-66ff-xgx4-vchm: Update protobufjs до 7.5.8 (також близько 6 подальших консультантів протобуфей)\nUpdate axios до 1.16.1 (закриває 13 консультантів осей)\nНадійшла до 0.25.x (закриває GHSA-67mh-4wv8-2f99)",
-        "zh-cn": "将 GHSA-66ff-xgx4-vchm: 更新原型bufjs至7.5.8(同时关闭另外6个原型bufjs咨询)\n将轴线更新为1.16.1(接近13条轴线建议)\n覆盖建筑到0.25.x(接近GHSA-67mh-4wv8-2f99)"
       }
     },
     "title": "Libreo Wallbox",
