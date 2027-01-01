@@ -19,7 +19,7 @@ Get informations for libreo wallboxes
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 1.6.11 (2027-01-01)
 * (spabas) Dev tooling: TypeScript 7, release-script 5, sinon 22, js-yaml 4.3.3; type annotations for the stricter TypeScript 7 check (no functional change)
 * (spabas) CI: grouped monthly Dependabot updates, removed unused auto-merge workflow
 * (spabas) Security (dev dependencies only): glob, minimatch and uuid advisories resolved via overrides; npm audit reports 0 vulnerabilities

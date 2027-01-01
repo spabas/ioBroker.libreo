@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "libreo",
-    "version": "1.6.10",
+    "version": "1.6.11",
     "news": {
+      "1.6.11": {
+        "en": "Dev tooling: TypeScript 7, release-script 5, sinon 22, js-yaml 4.3.3; type annotations for the stricter TypeScript 7 check (no functional change)\nCI: grouped monthly Dependabot updates, removed unused auto-merge workflow\nSecurity (dev dependencies only): glob, minimatch and uuid advisories resolved via overrides; npm audit reports 0 vulnerabilities",
+        "de": "Entwicklertools: TypeScript 7, Release-Script 5, Sinon 22, js-yaml 4.3.3; Typanmerkungen für den strengeren TypeScript 7-Test (keine Funktionsänderung)\nCI: Monatliche Dependabot-Updates, unbenutzter Auto-Merge entfernt\nSicherheit (nur Dev-Abhängigkeiten): Glob-, Minimatch- und UUID-Meldungen per Overrides; npm audit meldet 0 Schwachstellen",
+        "ru": "Инструменты для разработчиков: TypeScript 7, releas-script 5, sinon 22, js-yaml 4.3.3; аннотации типов для более строгой проверки TypeScript 7 (без функциональных изменений)\nCI: сгруппированные ежемесячные обновления Dependabot, удален неиспользуемый рабочий процесс автоматического слияния\nБезопасность (только зависимости от разработчиков): рекомендации glob, minimatch и uuid устранены с помощью переопределений; аудит npm сообщает об 0 уязвимостях",
+        "pt": "Ferramentas de desenvolvimento: TypeScript 7, release 5, sinon 22, js-yaml 4.3.3; anotações para a verificação mais rígida (sem alteração funcional)\nCI: atualizações mensais agrupadas do Dependabot, removeu a mesclagem automática\nSegurança (somente dependências dev): alertas glob, minimatch e uuid resolvidos; npm audit relata 0 vulnerabilidades",
+        "nl": "Ontwikkelingsgereedschap: TypeScript 7, release-script 5, sinon 22, js-yaml 4.3.3; typ annotaties voor de strengere TypeScript 7-controle (geen functionele wijziging)\nCI: gegroepeerde maandelijkse Dependabot-updates, ongebruikte workflow voor automatisch samenvoegen verwijderd\nBeveiliging (alleen voor ontwikkelaars): glob-, minimatch- en uuid-adviezen opgelost via overschrijvingen; npm-audit rapporteert 0 kwetsbaarheden",
+        "fr": "Outils de développement : TypeScript 7, release-script 5, sinon 22, js-yaml 4.3.3 ; annotations de type pour le contrôle strict de TypeScript 7 (aucun changement fonctionnel)\nCI : mises à jour mensuelles groupées de Dependabot, flux de fusion automatique supprimé\nSécurité (dépendances du développeur uniquement) : alertes glob, minimatch et UUID résolues par des overrides ; NPM Audit ne signale aucune faille",
+        "it": "Strumenti di sviluppo: TypeScript 7, release-script 5, sinon 22, js-yaml 4.3.3; annotazioni per il controllo più rigoroso di TypeScript 7\nCI: Dependabot mensili raggruppati, flusso di lavoro automatico rimosso\nSicurezza (solo dipendenze dev): avvisi glob, minimatch e uuid risolti tramite override; npm audit segnala 0 vulnerabilità",
+        "es": "Herramientas de desarrollo: TypeScript 7, release-script 5, sinon 22, js-yaml 4.3.3; escriba anotaciones para el control más estricto de TypeScript 7 (sin cambios funcionales)\nCI: agrupó las actualizaciones mensuales del Dependabot, eliminó\nSeguridad (solo dependencias de desarrollo): avisos de glob, minimatch y uuid resueltos mediante anulaciones; la auditoría de npm informa de 0 vulnerabilidades",
+        "pl": "Narzędzia deweloperskie: TypeScript 7, release-script 5, sinon 22, js-yaml 4.3.3; wpisz adnotacje dla bardziej rygorystycznej kontroli TypeScript 7 (brak zmian funkcjonalnych)\nCI: zgrupowane miesięczne aktualizacje Dependabot, usunięto nieużywany przepływ pracy automatycznego scalania\nBezpieczeństwo (tylko zależności od deweloperów): porady glob, minimatch i uuid zostały rozwiązane za pomocą nadpisań; raport audytu npm 0 luk w zabezpieczeniach",
+        "uk": "Інструменти розробника: TypeScript 7, сценарій випуску 5, sinon 22, js-yaml 4.3.3; анотації типу для більш суворої перевірки TypeScript 7 (без функціональних змін)\nCI: згруповані щомісячні оновлення Dependabot, видалено невикористаний робочий процес автоматичного об'єднання\nБезпека (лише залежності розробників): рекомендації glob, minimatch та uuid вирішені за допомогою перевизначення; аудит npm повідомляє про 0 вразливостей",
+        "zh-cn": "开发工具：TypeScript 7、release-script 5、sinon 22、js-yaml 4.3.3；用于更严格的 TypeScript 7 检查的类型注释（无功能变化）\nCI：对每月 Dependabot 更新进行了分组，删除了未使用的自动合并工作流程\n安全（仅限开发依赖关系）：glob、minimatch 和 uuid 建议已通过覆盖得到解决；npm 审计报告了 0 个漏洞"
+      },
       "1.6.10": {
         "en": "Security: remove cheerio and its HTML parser dependencies (parse5, domutils, css-what, css-select, htmlparser2, undici 7). The login form is now read by a small built-in parser. Closes CVE-2026-133245, CVE-2026-145164, CVE-2026-145168, CVE-2026-141399/-141400/-141401 and the undici advisories CVE-2026-87018, -87029, -109383, -109829, -109841, -109869, -109932\nSecurity: bump axios to 1.23 (CVE-2026-139876, CVE-2026-144616; follow-redirects CVE-2026-111755/-111756) and ws to 8.23 (CVE-2026-140009)\nDev: bump @iobroker/testing to 6 and mocha to 12, override cross-spawn (CVE-2026-137197/-137198); CI now tests on Node 22 and 24 (js-controller 8 requires Node >= 22)\nAdd `common.licenseInformation` to io-package.json",
         "de": "Sicherheit: Cheerio und seine HTML-Parser-Abhängigkeiten entfernen (parse5, domutils, css-what, css-select, htmlparser2, undici 7). Ein kleiner Parser liest nun das Login-Formular. Schließt CVE-2026-133245, CVE-2026-145164, CVE-2026-145168, CVE-2026-141399/-141400/-141401 und die Undici-Hinweise CVE-2026-87018, -87029, -109383, -109829, -109841, -109869, -109932\nSicherheit: Axios auf 1,23 (CVE-2026-139876, CVE-2026-144616; Follow-Redirects CVE-2026-111755/-111756) und WS auf 8,23 (CVE-2026-140009)\nDev: Bump @iobroker /testing auf 6 und Mocha auf 12, Cross-Spawn überschreiben (CVE-2026-137197/-137198); CI testet jetzt auf Node 22 und 24 (JS-Controller 8 benötigt Node >= 22)\n`common.licenseInfo` zu io-package.json hinzufügen",
@@ -80,19 +93,6 @@
         "pl": "Poprawiono GHSA- 66ff- xgx4-vchm: Aktualizuj protobufjs do 7.5.8 (także zamyka 6 dalszych doradców protobufjs)\nAktualizuj aksjos do 1.16.1 (zamyka 13 aksjońskich doradców)\nOverride esbuild to 0.25.x (closes GHSA- 67mh- 4wv8- 2f99)",
         "uk": "Виправлення GHSA-66ff-xgx4-vchm: Update protobufjs до 7.5.8 (також близько 6 подальших консультантів протобуфей)\nUpdate axios до 1.16.1 (закриває 13 консультантів осей)\nНадійшла до 0.25.x (закриває GHSA-67mh-4wv8-2f99)",
         "zh-cn": "将 GHSA-66ff-xgx4-vchm: 更新原型bufjs至7.5.8(同时关闭另外6个原型bufjs咨询)\n将轴线更新为1.16.1(接近13条轴线建议)\n覆盖建筑到0.25.x(接近GHSA-67mh-4wv8-2f99)"
-      },
-      "1.6.4": {
-        "en": "Fix GHSA-xq3m-2v4x-88gg: Update protobufjs to 7.5.5",
-        "de": "Fix GHSA-xq3m-2v4x-88gg: Update protobufjs auf 7.5.5",
-        "ru": "Исправление GHSA-xq3m-2v4x-88gg: обновление protobufjs до 7.5.5",
-        "pt": "Corrigir GHSA-xq3m-2v4x-88gg: Atualizar protobufjs para 7.5.5",
-        "nl": "Fix GHSA-xq3m-2v4x-88gg: protobufjs bijwerken naar 7.5.5",
-        "fr": "Correction GHSA-xq3m-2v4x-88gg: Mettre à jour protobufjs à 7.5.5",
-        "it": "Fix GHSA-xq3m-2v4x-88gg: Aggiornamento protobufjs a 7.5.5",
-        "es": "Fijar GHSA-xq3m-2v4x-88gg: Actualizar protobufjs a 7.5.5",
-        "pl": "Poprawiono GHSA-xq3m-2v4x-88gg: Aktualizuj protobufjs do 7.5.5",
-        "uk": "Виправлення GHSA-xq3m-2v4x-88gg: Update protobufjs до 7.5.5",
-        "zh-cn": "Fix GHSA-xq3m-2v4x-88gg: 将protobufjs更新至7.5.5"
       }
     },
     "title": "Libreo Wallbox",
