@@ -19,6 +19,9 @@ Get informations for libreo wallboxes
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+* (spabas) Dependencies: @iobroker/adapter-core 3.3.2 -> 3.5.0
+
 ### 1.6.11 (2027-01-01)
 * (spabas) Dev tooling: TypeScript 7, release-script 5, sinon 22, js-yaml 4.3.3; type annotations for the stricter TypeScript 7 check (no functional change)
 * (spabas) CI: grouped monthly Dependabot updates, removed unused auto-merge workflow
