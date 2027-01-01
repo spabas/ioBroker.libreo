@@ -10,7 +10,7 @@ const utils = require("@iobroker/adapter-core");
 const { parseHiddenForm } = require("./lib/parseHiddenForm");
 
 // Load your modules here, e.g.:
-const axios = require("axios").default;
+const axios = require("axios");
 const { wrapper } = require("axios-cookiejar-support");
 const tough = require("tough-cookie");
 const CircularJSON = require("circular-json");
@@ -34,6 +34,10 @@ class Libreo extends utils.Adapter {
 
 		this.cookieJar = new tough.CookieJar();
 		this.client = wrapper(axios.create({ jar: this.cookieJar }));
+
+		/** @type {WebSocket | null} */
+		this.ws = null;
+		this.socketInvocationId = 1;
 	}
 
 	/**
@@ -204,6 +208,7 @@ class Libreo extends utils.Adapter {
 	}
 
 	async GetChargingUserId(id) {
+		/** @type {ioBroker.StateValue | null} */
 		let userId = null;
 		const chargingUserState = await this.getStateAsync(id);
 		if (chargingUserState?.val)
