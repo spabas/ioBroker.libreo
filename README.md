@@ -22,6 +22,7 @@ Get informations for libreo wallboxes
 ### **WORK IN PROGRESS**
 * (spabas) Dev tooling: TypeScript 7, release-script 5, sinon 22, js-yaml 4.3.3; type annotations for the stricter TypeScript 7 check (no functional change)
 * (spabas) CI: grouped monthly Dependabot updates, removed unused auto-merge workflow
+* (spabas) Security (dev dependencies only): glob, minimatch and uuid advisories resolved via overrides; npm audit reports 0 vulnerabilities
 
 ### 1.6.10 (2026-12-27)
 * (spabas) Security: remove cheerio and its HTML parser dependencies (parse5, domutils, css-what, css-select, htmlparser2, undici 7). The login form is now read by a small built-in parser. Closes CVE-2026-133245, CVE-2026-145164, CVE-2026-145168, CVE-2026-141399/-141400/-141401 and the undici advisories CVE-2026-87018, -87029, -109383, -109829, -109841, -109869, -109932
